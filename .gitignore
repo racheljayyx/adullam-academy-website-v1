@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+
+# Node modules folder (if you have any Node stuff for tooling)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (if any)
+.env

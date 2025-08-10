@@ -1,0 +1,46 @@
+body {
+    font-family: 'Inter', sans-serif;
+    /* Using a light earth tone for the body background */
+    background-color: #fdfaf6; /* A very light cream/off-white */
+    color: #333; /* Dark grey for general text */
+}
+.section-heading {
+    color: #78350F; /* Darker gold/brown for headings */
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+.text-gold-dark {
+    color: #B45309; /* A rich, deep gold/orange for accents */
+}
+.bg-gold-light {
+    background-color: #FCD34D; /* Lighter gold for backgrounds */
+}
+.btn-primary {
+    background-color: #B45309; /* Primary button color - deep gold */
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px; /* Fully rounded */
+    transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #92400E; /* Darker gold on hover */
+}
+.card {
+    background-color: #fff;
+    border-radius: 0.75rem; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+/* Custom styles for the navigation menu on mobile */
+#mobile-menu {
+    display: none;
+}
+@media (max-width: 767px) {
+    #mobile-menu.active {
+        display: block;
+    }
+}
+.link-blue {
+    color: #0000ff !important;
+}

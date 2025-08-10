@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adullam Academy - Rooted. Empowered. Sent.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="manifest" href="/assets/site.webmanifest">
+</head>
+<body class="antialiased">
+
+    <nav class="bg-white shadow-sm py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-3">
+                <img src="/images/adullam-academy-logo.svg" alt="Adullam Academy Logo" class="h-12 w-auto rounded-full">
+                <span class="text-xl font-bold text-stone-800 hidden sm:block">Adullam Academy</span>
+            </a>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300">About Us</a>
+                <a href="#programs" class="text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300">Programs</a>
+                <a href="#support" class="text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300">Support Us</a>
+                <a href="#contact" class="text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300">Contact</a>
+            </div>
+
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-stone-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden bg-white py-2 px-4 shadow-md">
+            <a href="#about" class="block py-2 text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300 border-b border-gray-100">About Us</a>
+            <a href="#programs" class="block py-2 text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300 border-b border-gray-100">Programs</a>
+            <a href="#support" class="block py-2 text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300 border-b border-gray-100">Support Us</a>
+            <a href="#contact" class="block py-2 text-stone-700 hover:text-gold-dark font-medium transition-colors duration-300">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative bg-gradient-to-br from-amber-50 to-stone-200 py-20 md:py-32 text-center overflow-hidden rounded-b-lg">
+        <div class="container mx-auto px-4 relative z-10">
+            <img src="/images/adullam-academy-logo.svg" alt="Adullam Academy Logo" class="h-40 md:h-64 mx-auto mb-8 rounded-full shadow-lg">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-stone-800 mb-4 leading-tight">
+                Adullam Academy: <span class="text-gold-dark">Rooted. Empowered. Sent.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-stone-700 max-w-3xl mx-auto mb-8">
+                Grounding and Equipping Believers in their Identity, Abilities, and Responsibilities in Christ through Teaching, Prayer, and Spirit-led Discipleship.
+            </p>
+            <a href="#programs" class="btn-primary inline-block text-lg font-semibold shadow-lg hover:shadow-xl">
+                Explore Our Programs
+            </a>
+        </div>
+        <div class="absolute inset-0 z-0 opacity-20">
+            <div class="absolute top-1/4 left-1/4 w-48 h-48 bg-amber-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+            <div class="absolute top-1/2 right-1/4 w-64 h-64 bg-green-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+            <div class="absolute bottom-1/4 left-1/3 w-56 h-56 bg-stone-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl section-heading text-center mb-12">About Adullam Academy</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="card">
+                        <h3 class="text-2xl font-semibold text-gold-dark mb-3">Our Mission</h3>
+                        <p class="text-stone-700">To ground and equip believers in their <span class="font-semibold">identity, abilities, and responsibilities</span> in Christ through teaching, prayer, and Spirit-led discipleship.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-2xl font-semibold text-gold-dark mb-3">Our Vision</h3>
+                        <p class="text-stone-700">To raise a generation of Christ-centred believers who know their identity, walk in Spirit-empowered abilities, and fulfill their responsibilities with clarity and love.</p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-2xl font-semibold text-gold-dark mb-3">Core Scripture</h3>
+                        <p class="text-stone-700 italic">“Let your roots grow down into Him, and let your lives be built on Him.” – Colossians 2:7</p>
+                    </div>
+                </div>
+                <div class="card p-6 md:p-8">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-4">What Does Adullam Mean?</h3>
+                    <p class="text-stone-700 mb-4">
+                        “Adullam” – From 1 Samuel 22, a place of transformation for David’s followers, representing growth, equipping, and emergence of leaders.
+                    </p>
+                    <p class="text-stone-700 italic">
+                        <span class="font-semibold">Scriptural Inspiration:</span> 1 Samuel 22:1–2 – “David left Gath and escaped to the cave of Adullam. When his brothers and his father’s household heard about it, they went down to him there. All those who were in distress or in debt or discontented gathered around him, and he became their commander. About four hundred men were with him.”
+                    </p>
+                    <p class="mt-4 text-stone-700">
+                        This reflects Adullam’s spiritual vision of transformation, maturity, and Spirit-led empowerment grounded in God’s Word.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pillars-values" class="py-16 md:py-24 bg-stone-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl section-heading text-center mb-12">Our Core Pillars & Values</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-4">Core Pillars</h3>
+                    <ul class="space-y-4 text-stone-700">
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Christ-Centred:</strong> Keeping Christ at the heart of all we do.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Identity:</strong> Grounding believers in who they are in Christ.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Abilities:</strong> Cultivating the fullness of the Spirit expressed through each believer.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Responsibilities:</strong> Empowering them to walk in spiritual maturity and active service.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-4">Core Values</h3>
+                    <ul class="space-y-4 text-stone-700">
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Rooted in Scripture:</strong> Our teachings and practices flow from God’s Word.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Spirit-Led:</strong> We depend on the guidance and power of the Holy Spirit.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Community:</strong> We grow together through authentic relationships and mutual support.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Activation:</strong> Equipping believers for active ministry in all areas of life.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold-dark mr-3 text-xl">&#10003;</span>
+                            <div>
+                                <strong class="block">Love Walk:</strong> Living out God’s love through character, humility, and compassion.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl section-heading text-center mb-12">Our Programs & Gatherings</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-3">A. Daily Online Prayer Meetings – The Forge</h3>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Time:</strong> Daily, 9PM–11PM (UK Time)</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Platform:</strong> Zoom</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Format:</strong></p>
+                    <ul class="list-disc list-inside text-stone-700 ml-4 mb-4">
+                        <li>9:00–9:15 PM: Bible Reading</li>
+                        <li>9:15–10:45 PM: Prayer</li>
+                        <li>10:45–11:00 PM: Book Reading</li>
+                    </ul>
+                    <p class="text-stone-700"><strong class="font-medium">Focus:</strong> Strengthening personal intimacy with God and cultivating a lifestyle of prayer; Interactive, Spirit-led space drawing a global community of believers; Building daily discipline and sensitivity to the Holy Spirit.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-3">B. Weekly In-Person Gathering – Rooted</h3>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Location:</strong> Dunkirk & Old Lenton Community Centre, Nottingham, NG7 2JW</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Time:</strong> Fridays, 5PM–11PM</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Format:</strong> Worship, Teaching, and Prayer integrated around the three focus areas: Identity, Abilities, Responsibilities; Immersive and Spirit-led with space for group ministry, activation, and prophetic encouragement.</p>
+                    <p class="text-stone-700"><strong class="font-medium">Purpose:</strong> Weekly spiritual refreshment, grounding, and fellowship in the local community.</p>
+                </div>
+<!--
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-3">C. Monthly In-Person Gathering – The Furnace</h3>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Location:</strong> Same venue as above</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Time:</strong> Last Saturday of the Month, 7AM–7PM</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Format:</strong></p>
+                    <ul class="list-disc list-inside text-stone-700 ml-4 mb-4">
+                        <li>7:00–9:00 AM: Teaching</li>
+                        <li>9.00-9.30 AM: Interlude</li>
+                        <li>9:30 AM–3:30 PM: Extended Prayer and Worship</li>
+                        <li>3:30–4:30 PM: Fellowship</li>
+                        <li>4.30-5:00 PM: Interlude</li>
+                        <li>5:00–7:00 PM: Socials</li>
+                    </ul>
+                    <p class="text-stone-700"><strong class="font-medium">Purpose:</strong> Deep spiritual renewal, equipping, and focus on long-form engagement with God’s presence.</p>
+                </div>
+-->            
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-gold-dark mb-3">C. Weekly Bible Study (Zoom)</h3>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Time:</strong> Weekly, 7AM–9AM</p>
+                    <p class="text-stone-700 mb-2"><strong class="font-medium">Platform:</strong> Zoom</p>
+                    <p class="text-stone-700"><strong class="font-medium">Focus:</strong> In-depth Bible study centered on identity, the fullness of the Spirit, and Christian responsibility; Interactive and Spirit-led sessions drawing believers from across the globe; Designed to deepen biblical understanding, personal conviction, and application.</p>
+                </div>
+            </div>
+
+            <div class="card mt-12 text-center max-w-2xl mx-auto p-6 bg-gold-light/20">
+                <h3 class="text-2xl font-semibold text-gold-dark mb-3">Our Target Audience</h3>
+                <p class="text-stone-700">Believers seeking spiritual depth, clarity, and the higher calling.</p>
+                <p class="text-stone-700">Individuals hungry for consistent community and accountability in their Christian walk.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="support" class="py-16 md:py-24 bg-stone-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl section-heading mb-12">Support Our Ministry</h2>
+            <p class="text-lg text-stone-700 max-w-3xl mx-auto mb-8">
+                We welcome those who are led to support the work of Adullam Academy. Your giving enables us to provide Spirit-led gatherings, prayer and teaching resources, venue costs, outreach/charitable efforts, and leadership development.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="card p-6">
+                    <h3 class="text-xl font-semibold text-gold-dark mb-3">Online Giving</h3>
+                    <p class="text-stone-700 mb-4">Visit our secure online giving page:</p>
+                    <a href="https://www.adullamacademy.co.uk/donate" target="_blank" class="btn-primary inline-block font-semibold">
+                        Give Online
+                    </a>
+                </div>
+
+                <div class="card p-6">
+                    <h3 class="text-xl font-semibold text-gold-dark mb-3">Bank Transfer</h3>
+                    <p class="text-stone-700"><strong>Account Name:</strong> Adullam Academy Limited</p>
+                    <p class="text-stone-700"><strong>Sort Code:</strong> 305466</p>
+                    <p class="text-stone-700"><strong>Account Number:</strong> 33139460</p>
+                </div>
+
+                <div class="card p-6">
+                    <h3 class="text-xl font-semibold text-gold-dark mb-3">Standing Orders</h3>
+                    <p class="text-stone-700">Set up recurring monthly giving through your bank for consistent support.</p>
+                </div>
+            </div>
+
+            <div class="card p-6 max-w-3xl mx-auto bg-gold-light/20">
+                <h3 class="text-xl font-semibold text-gold-dark mb-3">Stewardship Commitment</h3>
+                <p class="text-stone-700 mb-4">
+                    We are committed to transparent financial stewardship and accountability, ensuring all funds are used for the growth, spiritual equipping, and outreach work of the ministry.
+                </p>
+                <p class="text-stone-700">
+                    <strong class="font-semibold">Thank You:</strong> Your gift helps us in reaching the hearts of men with the message of God’s Kingdom especially among young adults. Thank you for partnering with us.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl section-heading mb-12">Sign Up & Stay Connected</h2>
+            <p class="text-lg text-stone-700 max-w-3xl mx-auto mb-8">
+                Join our community and stay informed about gatherings, teachings, and resources.
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="card p-6">
+                    <h3 class="text-xl font-semibold text-gold-dark mb-3">Join Our Community</h3>
+                    <p class="text-stone-700 mb-4">Receive updates on gatherings, teachings, and resources.</p>
+                    <a href="https://bit.ly/adullamacademy" target="_blank" class="btn-primary inline-block font-semibold">
+                        👉 Sign Up Here
+                    </a>
+                </div>
+
+                <div class="card p-6">
+                    <h3 class="text-xl font-semibold text-gold-dark mb-3">Access Resources</h3>
+                    <p class="text-stone-700 mb-4">Find valuable teachings and materials on our Telegram channel.</p>
+                    <a href="https://t.me/adullamchristiannetwork" target="_blank" class="btn-primary inline-block font-semibold">
+                        Telegram Channel
+                    </a>
+                </div>
+
+                <div class="card p-6">
+                    <h3 class="text-xl font-semibold text-gold-dark mb-3">Follow Us</h3>
+                    <p class="text-stone-700 mb-4">Connect with us on social media:</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="https://instagram.com/adullamacademy" target="_blank" class="text-gold-dark hover:text-gold-dark/70 transition-colors duration-300">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.002 3.797.048.843.04 1.48.153 2.07.355.62.206 1.173.47 1.64.937.467.467.73 1.017.937 1.639.207.59.318 1.228.358 2.069.046 1.013.048 1.37.048 3.797s-.002 2.784-.048 3.797c-.04.843-.153 1.48-.355 2.07-.206.62-.47 1.173-.937 1.64-.467.467-1.017.73-1.639.937-.59.207-1.228.318-2.069.358-1.013.046-1.37.048-3.797.048s-2.784-.002-3.797-.048c-.843-.04-1.48-.153-2.07-.355-.62-.206-1.173-.47-1.64-.937-.467-.467-.73-1.017-.937-1.639-.207-.59-.318-1.228-.358-2.069-.046-1.013-.048-1.37-.048-3.797s.002-2.784.048-3.797c.04-.843.153-1.48.355-2.07.206-.62.47-1.173.937-1.64.467-.467 1.017-.73 1.639-.937.59-.207 1.228-.318 2.069-.358C9.537 2.002 9.89 2 12.315 2zm0 2.16c-2.841 0-3.17.01-4.281.056-.71.03-1.049.11-1.35.218-.328.12-.588.27-.818.498-.23.23-.378.48-.498.818-.108.3-.188.64-.218 1.35-.046 1.11-.056 1.44-.056 4.28s.01 3.17.056 4.281c.03.71.11 1.049.218 1.35.12.328.27.588.498.818.23.23.48.378.818.498.3.108.64.188 1.35.218 1.11.046 1.44.056 4.28.056s3.17-.01 4.281-.056c.71-.03 1.049-.11 1.35-.218.328-.12.588-.27.818-.498.23-.23.378-.48.498-.818.108-.3.188-.64.218-1.35.046-1.11.056-1.44.056-4.28s-.01-3.17-.056-4.281c-.03-.71-.11-1.049-.218-1.35-.12-.328-.27-.588-.498-.818-.23-.23-.48-.378-.818-.498-.3-.108-.64-.188-1.35-.218C15.485 4.16 15.155 4.15 12.315 4.15zm0 6.17a3.44 3.44 0 100 6.88 3.44 3.44 0 000-6.88zm0 2.16a1.28 1.28 0 110 2.56 1.28 1.28 0 010-2.56zm7.26-6.162a.88.88 0 100 1.76.88.88 0 000-1.76z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com/adullamacademy" target="_blank" class="text-gold-dark hover:text-gold-dark/70 transition-colors duration-300">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.776-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33V22H12c5.523 0 10-4.477 10-10z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <a href="https://x.com/adullamacademy" target="_blank" class="text-gold-dark hover:text-gold-dark/70 transition-colors duration-300">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.21-6.873L4.92 21.75H1.616l7.228-8.26L1.616 2.25H8.51l4.743 6.255L18.244 2.25zm-.308 1.388L9.429 12.001 2.974 21h3.344l5.215-6.874 5.723 6.874H21.02l-7.227-8.26 7.199-8.26h-3.308z"/>
+                            </svg>
+                        </a>
+                        </div>
+                </div>
+            </div>
+
+            <div class="card p-6 max-w-2xl mx-auto bg-gold-light/20">
+                <h3 class="text-xl font-semibold text-gold-dark mb-3">Get in Touch</h3>
+                <p class="text-stone-700 mb-2"><strong>Email:</strong> <a href="mailto:admin@adullamacademy.co.uk" class="text-gold-dark hover:underline">admin@adullamacademy.co.uk</a></p>
+                <p class="text-stone-700 mb-2"><strong>Location:</strong> Nottingham, UK</p>
+                <p class="text-stone-700"><strong>Primary Meeting Venue:</strong> Dunkirk & Old Lenton Community Centre, Montpelier Road, Nottingham, NG7 2JW, United Kingdom</p>
+                <a href="https://bit.ly/adullammeeting" class="link-blue" target="_blank">bit.ly/adullammeeting</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-6">
+                <a href="#about" class="hover:text-gold-light transition-colors duration-300">About Us</a>
+                <a href="#programs" class="hover:text-gold-light transition-colors duration-300">Programs</a>
+                <a href="#support" class="hover:text-gold-light transition-colors duration-300">Support Us</a>
+                <a href="#contact" class="hover:text-gold-light transition-colors duration-300">Contact</a>
+            </div>
+            <p class="text-sm text-stone-400 mb-2">&copy; 2025 Adullam Academy Limited. All rights reserved.</p>
+            <p class="text-sm text-stone-400">Registered Limited Company with the UK Government.</p>
+        </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
